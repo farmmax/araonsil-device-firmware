@@ -1,0 +1,23 @@
+/**
+ * config.h — 디바이스별 설정
+ *
+ * 이 파일을 config.h로 복사한 뒤 실제 값으로 수정하세요.
+ * config.h는 .gitignore에 포함되어 Git에 올라가지 않습니다.
+ */
+
+#ifndef CONFIG_H
+#define CONFIG_H
+
+// ── WiFi ──
+#define WIFI_SSID     "your-wifi-ssid"
+#define WIFI_PASS     "your-wifi-password"
+
+// ── MQTT 브로커 (RPi5 Aedes) ──
+#define MQTT_HOST     "172.16.1.1"    // RPi5 IP (현장 네트워크)
+#define MQTT_PORT     16300
+
+// ── 디바이스 식별 ──
+#define DEVICE_TYPE   "com.farmmax.relay"
+#define DEVICE_ID     "esp32-001"
+
+#endif
